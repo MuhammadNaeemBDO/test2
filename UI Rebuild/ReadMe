@@ -1,0 +1,37 @@
+Dashboard 8.1 UI Rebuild Features the following;
+
+Created Profile Tab which removed "Your information" section from dashboard.
+
+Merged Loan and Returns tab into Profile Tab instead.
+
+Dashboard has been merged with check out, 
+
+Dashboard 8.15 UI Rebuild Features the following;
+
+Centralised login page, modernised the look of the login page.
+
+Removed sign up button. Instead have a clickable text "Click here" which brings the user to the sign up page.
+
+Instead of Radio button selection "staff" or "Customer" 2 modernised boxes which change colour depending on which is selected. Still debating if to change it or not.
+
+Massive changes to sign up page, before when sign up page opened it kept the login page open, now it closes when a new window pops up.
+When sign up page opened up it would appear in the top left corner of the screen, now it appears in the centre.
+
+
+
+Next step is to remove clutter from Sign up page, move it to the profile tab, will only require the user to type in a Username and password, to verify their account they will need to add their personal information in the profile tab.
+
+
+
+Feature to consider;
+Automatically selects staff or customer based on the Username.
+
+0.82 
+Functional Database, previous iteration was not inserting. 
+Slight UI change in profile and dashboard area.
+
+0.83 
+Added Return Button on registration screen,
+added a add button which shows up only on staff screen, which then opens a pop up window to input book data into the database.
+added a visual Admin panel in "Your information" tab
+
